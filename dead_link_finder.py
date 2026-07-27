@@ -165,7 +165,7 @@ def generate_html_report(start_url, results, output_path="report.html"):
 
   .stats {{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 14px;
     margin: 32px 0 40px;
   }}
@@ -293,10 +293,6 @@ def generate_html_report(start_url, results, output_path="report.html"):
     box-shadow: 0 4px 16px rgba(124, 156, 255, 0.35);
   }}
   .csv-btn:active {{ transform: translateY(0); }}
-
-  @media (max-width: 640px) {{
-    .stats {{ grid-template-columns: repeat(2, 1fr); }}
-  }}
 </style>
 </head>
 <body>
